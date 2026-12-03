@@ -6,7 +6,7 @@ const photos = Object.entries(rawPhotos()).filter(([, p]) => !p.ai);
 const aiPics = Object.entries(rawPhotos()).filter(([, p]) => p.ai);
 ---
 
-<Base title="사진·자료 출처">
+<Base title="사진·자료 출처" hubBar>
   <h1>📷 사진·자료 출처</h1>
   <p class="muted">이 사이트의 사진은 위키미디어 공용(Wikimedia Commons)에서 자유 이용 허락(CC0·퍼블릭 도메인·CC BY·CC BY-SA)된 것만 썼어요. 크기를 줄여 사용했어요.</p>
   <div class="tbl-scroll">

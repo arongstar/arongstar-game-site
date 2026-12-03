@@ -9,8 +9,10 @@ interface Props {
   bodyClass?: string;
   wide?: boolean;
   bare?: boolean; // 머리글 없이 (전자칠판 화면)
+  hubBar?: boolean; // 맨 위에 아롱별 교실 공통 띠 (홈·선생님용 화면에만. 학생 게임 화면에는 넣지 않아요)
 }
-const { title, description = SITE.description, bodyClass = '', wide = false, bare = false } = Astro.props;
+const { title, description = SITE.description, bodyClass = '', wide = false, bare = false, hubBar = false } = Astro.props;
+const showHubBar = hubBar && !bare;
 const fullTitle = title ? `${title} · ${SITE.title}` : SITE.title;
 ---
 
@@ -30,8 +32,11 @@ const fullTitle = title ? `${title} · ${SITE.title}` : SITE.title;
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
     />
+    {/* 아롱별 교실 공통 띠: 허브·연수 교안·AI 탐험 기지로 오가는 링크 (쿠키·추적 없음) */}
+    {showHubBar && <script is:inline src="https://arongstar.github.io/hub-bar.js" defer data-current="games" />}
   </head>
   <body class={bodyClass}>
+    {showHubBar && <hub-bar current="games" />}
     {
       !bare && (
         <header class="site-head">

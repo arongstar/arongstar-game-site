@@ -22,7 +22,7 @@ const VERBS = {
 const cats = ['지식·이해', '과정·기능', '가치·태도'] as const;
 ---
 
-<Base title={`선생님용 — ${u.title}`}>
+<Base title={`선생님용 — ${u.title}`} hubBar>
   <a slot="head" class="btn ghost small" href={studentPath}>🗺️ 학생 화면</a>
   <div class="teacher">
     <p class="muted">{u.subject} · {u.grade}학년 {u.semester}학기 · {u.unitNo}단원</p>
