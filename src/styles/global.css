@@ -57,6 +57,7 @@ button { font: inherit; color: inherit; }
 .brand { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-title); font-size: 1.35rem; color: var(--primary-strong); text-decoration: none; }
 .brand-mark { font-size: 1.4rem; }
 .site-foot { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 24px 16px 40px; }
+.site-foot .site-credit { margin-top: 4px; font-size: 0.8rem; }
 
 /* 버튼 */
 .btn {
