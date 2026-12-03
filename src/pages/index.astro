@@ -15,7 +15,7 @@ const counts = Object.fromEntries(await Promise.all(units.map(async (u) => [u.id
 const soon = SUBJECTS.filter((s) => !bySubject.has(s) && s !== '수학');
 ---
 
-<Base>
+<Base hubBar>
   <section class="hero">
     <div style="font-size:3rem" aria-hidden="true">🎲🗺️🏆</div>
     <h1>{SITE.title}</h1>

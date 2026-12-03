@@ -923,3 +923,8 @@ textarea:focus, input[type='text']:focus { outline: none; border-color: var(--pr
 .rpg-view .me.has-frames { width: auto; height: 7.4%; }
 .rpg-view .me.has-frames img { width: auto; height: 100%; }
 .rpg-view .me.has-frames.walking img { animation: none; }
+
+/* 아롱별 교실 공통 띠 (https://arongstar.github.io/hub-bar.js) — 스크립트가 늦게 떠도 화면이 밀리지 않게 자리를 잡아 둬요 */
+hub-bar { display: block; min-height: 43px; }
+hub-bar:not(:defined) { background: #fffdf4; border-bottom: 3px solid #1d2340; box-sizing: border-box; }
+@media print { hub-bar { display: none; } }
